@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fight or Pay: NYC parking tickets</title>
+<meta name="description" content="See how often drivers win disputes over a New York City ticket like yours.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Fight or Pay?</h1><p>See how often drivers win when they dispute a New York City ticket like yours.</p></header>
+<main>
+<form id="f" class="ticket" autocomplete="off">
+  <h2>Your ticket</h2>
+  <label for="v">What is it for?</label>
+  <select id="v" required></select>
+  <div id="place">
+    <label for="p">Precinct <small>printed on the ticket</small></label>
+    <select id="p"></select>
+    <label for="a">Who wrote it?</label>
+    <select id="a"><option>Traffic agent</option><option>Police</option><option>Sanitation</option><option>Other</option></select>
+  </div>
+  <div class="two">
+    <div><label for="d">Date</label><input id="d" type="date" required></div>
+    <div><label for="h">Time</label><input id="h" type="time" value="11:00" required></div>
+  </div>
+  <label for="s">Plate state</label>
+  <select id="s"><option value="NY">New York</option><option value="NJ">New Jersey</option><option value="Other">Other</option></select>
+  <p class="private">Nothing you enter leaves this page.</p>
+</form>
+<section id="r" class="result" aria-live="polite"></section>
+</main>
+<section id="how" class="how"></section>
+<footer>Not legal advice, and not run by the City. Data: <a href="https://data.cityofnewyork.us/City-Government/Open-Parking-and-Camera-Violations/nc67-uf89">NYC Open Data</a>. Rules: <a href="https://www.nyc.gov/site/finance/vehicles/dispute-a-ticket.page">NYC Department of Finance</a>.</footer>
+<script src="model.js"></script><script src="score.js"></script><script src="app.js"></script>
+</body>
+</html>

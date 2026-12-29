@@ -1,0 +1,164 @@
+{
+  "first half of 2025": {
+    "train": 211601,
+    "test": 100891,
+    "won_pct": 24.561,
+    "auc_points_table": 0.729,
+    "auc_violation_rate_only": 0.687,
+    "auc_boosted_trees": 0.732,
+    "brier": 0.16,
+    "brier_violation_rate_only": 0.168,
+    "won_pct_by_predicted_tenth": [
+      7.096,
+      10.417,
+      12.707,
+      17.296,
+      18.03,
+      20.448,
+      21.191,
+      33.274,
+      45.941,
+      59.213
+    ],
+    "predicted_pct_by_tenth": [
+      6.438,
+      10.994,
+      13.565,
+      16.544,
+      19.369,
+      22.614,
+      26.439,
+      36.08,
+      48.228,
+      62.575
+    ],
+    "bands": {
+      "low": {
+        "share_pct": 46.361,
+        "won_pct": 12.661
+      },
+      "fair": {
+        "share_pct": 27.597,
+        "won_pct": 21.83
+      },
+      "good": {
+        "share_pct": 26.042,
+        "won_pct": 48.641,
+        "predicted_pct": 51.477
+      }
+    }
+  },
+  "second half of 2025": {
+    "train": 205230,
+    "test": 92126,
+    "won_pct": 24.349,
+    "auc_points_table": 0.696,
+    "auc_violation_rate_only": 0.651,
+    "auc_boosted_trees": 0.7,
+    "brier": 0.167,
+    "brier_violation_rate_only": 0.175,
+    "won_pct_by_predicted_tenth": [
+      14.1,
+      9.052,
+      13.157,
+      14.957,
+      19.182,
+      21.535,
+      22.406,
+      33.029,
+      43.498,
+      52.578
+    ],
+    "predicted_pct_by_tenth": [
+      2.235,
+      9.438,
+      11.94,
+      14.211,
+      17.251,
+      19.448,
+      21.911,
+      31.0,
+      45.68,
+      58.648
+    ],
+    "bands": {
+      "low": {
+        "share_pct": 57.477,
+        "won_pct": 14.97
+      },
+      "fair": {
+        "share_pct": 20.394,
+        "won_pct": 26.331
+      },
+      "good": {
+        "share_pct": 22.129,
+        "won_pct": 46.883,
+        "predicted_pct": 50.653
+      }
+    }
+  },
+  "first half of 2026": {
+    "train": 193323,
+    "test": 89221,
+    "won_pct": 23.805,
+    "auc_points_table": 0.706,
+    "auc_violation_rate_only": 0.65,
+    "auc_boosted_trees": 0.71,
+    "brier": 0.163,
+    "brier_violation_rate_only": 0.172,
+    "won_pct_by_predicted_tenth": [
+      8.125,
+      10.603,
+      12.564,
+      17.317,
+      17.9,
+      21.262,
+      25.846,
+      31.708,
+      37.335,
+      55.391
+    ],
+    "predicted_pct_by_tenth": [
+      10.382,
+      14.547,
+      16.828,
+      18.73,
+      20.857,
+      23.738,
+      26.973,
+      31.545,
+      37.954,
+      50.253
+    ],
+    "bands": {
+      "low": {
+        "share_pct": 41.032,
+        "won_pct": 12.237
+      },
+      "fair": {
+        "share_pct": 39.29,
+        "won_pct": 24.444
+      },
+      "good": {
+        "share_pct": 19.678,
+        "won_pct": 46.648,
+        "predicted_pct": 44.254
+      }
+    }
+  },
+  "trend": {
+    "all_tickets_won_pct": {
+      "2023": 30.344,
+      "2024": 28.166,
+      "2025": 24.46,
+      "2026": 23.805
+    },
+    "meter_receipt_won_pct": {
+      "2023": 63.873,
+      "2024": 56.886,
+      "2025": 47.665,
+      "2026": 40.402
+    },
+    "tickets": 697177
+  }
+}
